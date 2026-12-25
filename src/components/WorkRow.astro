@@ -1,35 +1,52 @@
 ---
-import type { CollectionEntry } from 'astro:content';
-import { formatDate } from '@/utils/formatDate';
+import { Image } from "astro:assets";
+import type { CollectionEntry } from "astro:content";
+import { formatDate } from "@/utils/formatDate";
 
 interface Props {
-  entry: CollectionEntry<'work'>;
+  entry: CollectionEntry<"work">;
 }
 
 const { entry } = Astro.props;
-const { title, summary, date, tags } = entry.data;
+const { title, summary, date, tags, cover } = entry.data;
 
-const stamp = formatDate(date, 'compact');
+const stamp = formatDate(date, "compact");
 ---
 
 <a
   href={`/work/${entry.id}`}
-  class="group border-line hover:border-signal grid grid-cols-[3.5rem_1fr_auto] items-center gap-4 border-b py-5 transition-colors sm:grid-cols-[4.5rem_1fr_auto] sm:gap-6"
+  class="group border-line hover:border-signal grid grid-cols-[3.5rem_6rem_1fr_auto] items-center gap-4 border-b py-5 transition-colors sm:grid-cols-[4.5rem_10rem_1fr_auto] sm:gap-4"
 >
   <span class="text-ink-soft font-mono text-xs">{stamp}</span>
 
-  <span class="min-w-0">
+  {cover ? (
+    <Image
+      src={cover}
+      alt=""
+      width={192}
+      height={144}
+      fit="cover"
+      class="aspect-ratio:4/3 w-full rounded-md object-cover"
+    />
+  ) : (
     <span
-      class="font-display text-ink group-hover:text-signal block truncate text-lg transition-colors"
-    >
+      class="bg-line aspect-ratio:4/3 w-full rounded-md"
+      aria-hidden="true"
+    ></span>
+  )}
+
+  <span class="min-w-0">
+    <span class="font-display text-ink group-hover:text-signal block truncate text-lg transition-colors">
       {title}
     </span>
-    <span class="text-ink-soft hidden truncate text-sm sm:block">{summary}</span>
+    <span class="text-ink-soft hidden truncate text-sm sm:block">
+      {summary}
+    </span>
   </span>
 
   <span class="flex items-center gap-4">
     <span class="text-ink-soft hidden font-mono text-[11px] md:block">
-      {tags.slice(0, 2).join(' · ')}
+      {tags.slice(0, 2).join(" · ")}
     </span>
     <span
       aria-hidden="true"

@@ -1,11 +1,11 @@
 ---
-import { getCollection, render, type CollectionEntry } from 'astro:content';
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import Button from '@/components/Button.astro';
-import { formatDate } from '@/utils/formatDate';
+import { getCollection, render, type CollectionEntry } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Button from "@/components/Button.astro";
+import { formatDate } from "@/utils/formatDate";
 
 export async function getStaticPaths() {
-  const entries = await getCollection('work', ({ data }) => !data.draft);
+  const entries = await getCollection("work", ({ data }) => !data.draft);
   return entries.map((entry) => ({
     params: { id: entry.id },
     props: { entry },
@@ -13,11 +13,11 @@ export async function getStaticPaths() {
 }
 
 interface Props {
-  entry: CollectionEntry<'work'>;
+  entry: CollectionEntry<"work">;
 }
 
 const { entry } = Astro.props;
-const { title, summary, role, date, tags, url, repo } = entry.data;
+const { title, summary, role, date, tags, url, repo, pdf } = entry.data;
 const { Content } = await render(entry);
 
 const formattedDate = formatDate(date);
@@ -25,7 +25,10 @@ const formattedDate = formatDate(date);
 
 <BaseLayout title={title} description={summary}>
   <article class="mx-auto max-w-3xl px-6 pt-16 pb-24 sm:pt-24">
-    <a href="/work" class="text-ink-soft hover:text-signal font-mono text-xs transition-colors">
+    <a
+      href="/work"
+      class="text-ink-soft hover:text-signal font-mono text-xs transition-colors"
+    >
       ← All work
     </a>
 
@@ -33,19 +36,21 @@ const formattedDate = formatDate(date);
       {title}
     </h1>
 
-    <dl
-      class="border-line text-ink-soft mt-6 flex flex-wrap gap-x-8 gap-y-2 border-y py-4 font-mono text-xs"
-    >
-      <div><dt class="inline">Role —</dt><dd class="inline">{role}</dd></div>
-      <div><dt class="inline">Date —</dt><dd class="inline">{formattedDate}</dd></div>
-      {
-        tags.length > 0 && (
-          <div>
-            <dt class="inline">Stack — </dt>
-            <dd class="inline">{tags.join(', ')}</dd>
-          </div>
-        )
-      }
+    <dl class="border-line text-ink-soft mt-6 flex flex-wrap gap-x-8 gap-y-2 border-y py-4 font-mono text-xs">
+      <div>
+        <dt class="inline">Role —</dt>
+        <dd class="inline">{role}</dd>
+      </div>
+      <div>
+        <dt class="inline">Date —</dt>
+        <dd class="inline">{formattedDate}</dd>
+      </div>
+      {tags.length > 0 && (
+        <div>
+          <dt class="inline">Tags — </dt>
+          <dd class="inline">{tags.join(", ")}</dd>
+        </div>
+      )}
     </dl>
 
     <div class="prose prose-sm sm:prose-base mt-10 max-w-2xl">
@@ -53,20 +58,23 @@ const formattedDate = formatDate(date);
     </div>
 
     <div class="mt-10 flex flex-wrap gap-3">
-      {
-        url && (
-          <Button href={url} variant="solid">
-            Visit live →
+      {url && (
+        <Button href={url} variant="solid">
+          More →
+        </Button>
+      )}
+      {repo && (
+        <Button href={repo} variant="ghost">
+          View source
+        </Button>
+      )}
+      <div class="mt-10 flex flex-wrap gap-3">
+        {pdf && (
+          <Button href={pdf} variant="solid" download>
+            Download Case Study
           </Button>
-        )
-      }
-      {
-        repo && (
-          <Button href={repo} variant="ghost">
-            View source
-          </Button>
-        )
-      }
+        )}
+      </div>
     </div>
   </article>
 </BaseLayout>

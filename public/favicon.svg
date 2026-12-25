@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><style>
-    .bg { fill: #F7F6F3; }
-    .fg { fill: #15161B; }
-    .accent { fill: #3D3DFF; }
-    @media (prefers-color-scheme: dark) {
-      .bg { fill: #101114; }
-      .fg { fill: #F2F1ED; }
-      .accent { fill: #7B7BFF; }
-    }
-  </style><rect class="bg" width="32" height="32" rx="6"></rect><rect class="fg" x="7" y="9.7" width="18" height="2.6" rx="1.3"></rect><rect class="fg" x="7" y="14.7" width="18" height="2.6" rx="1.3"></rect><rect class="accent" x="7" y="19.7" width="10" height="2.6" rx="1.3"></rect></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2017.08 2010.06" fill="#ffffff">
+  <rect x="806.83" y="403.42" width="403.42" height="403.42" />
+  <polygon points="403.42 0 0 0 0 403.42 0 806.83 403.42 806.83 403.42 403.42 806.83 403.42 806.83 0 403.42 0" />
+  <polygon
+    points="1613.67 0 1210.25 0 1210.25 403.42 1613.67 403.42 1613.67 806.83 2017.08 806.83 2017.08 403.42 2017.08 0 1613.67 0" />
+  <polygon
+    points="1613.67 1203.23 1613.67 1606.65 1210.25 1606.65 1210.25 2010.06 1613.67 2010.06 2017.08 2010.06 2017.08 1606.65 2017.08 1203.23 1613.67 1203.23" />
+  <polygon
+    points="403.42 1606.65 403.42 1203.23 0 1203.23 0 1606.65 0 2010.06 403.42 2010.06 806.83 2010.06 806.83 1606.65 403.42 1606.65" />
+  <rect x="806.83" y="1203.23" width="403.42" height="403.42" />
+</svg>

@@ -17,6 +17,7 @@ const work = defineCollection({
       cover: image().optional(),
       url: z.url().optional(),
       repo: z.url().optional(),
+      pdf: z.string().optional(),
       featured: z.boolean().default(false),
       draft: z.boolean().default(false),
     }),
