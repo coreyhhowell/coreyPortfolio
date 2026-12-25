@@ -5,11 +5,12 @@ import tailwindcss from "@tailwindcss/vite";
 
 // Replace with your production URL after deploying to Vercel / Netlify.
 // It powers the sitemap and the canonical / Open Graph URLs in BaseLayout.
-const SITE_URL = "https://coreyhhowell.github.io";
+const SITE_URL = "https://coreyhhowell.com";
+// const SITE_URL = "https://coreyhhowell.github.io";
 
 export default defineConfig({
   site: SITE_URL,
-  base: "/testWeb",
+  //base: "/testWeb",
   integrations: [sitemap()],
 
   // Prefetches internal links on hover/viewport entry for near-instant navigation.
