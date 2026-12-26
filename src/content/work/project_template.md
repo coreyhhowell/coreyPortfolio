@@ -20,3 +20,9 @@ Early versions tried to surface every signal — speed, fuel, delay risk, custom
 - Offline-tolerant state, since depot wifi drops constantly
 
 Built with React and Mapbox GL, with a small Node service translating raw GPS pings into the simplified events the frontend actually needs.
+<p class="codepen" data-theme-id="dark" data-height="551" data-pen-title="Plant Point Cloud Morphing Idea Three.JS" data-preview="true" data-default-tab="html,result" data-slug-hash="ByNKdQQ" data-user="halfapimpcreamcorn" style="height: 551px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
+  <span>See the Pen <a href="https://codepen.io/halfapimpcreamcorn/pen/ByNKdQQ">
+  Plant Point Cloud Morphing Idea Three.JS</a> by Corey Howell (<a href="https://codepen.io/halfapimpcreamcorn">@halfapimpcreamcorn</a>)
+  on <a href="https://codepen.io">CodePen</a>.</span>
+</p>
+<script async src="https://public.codepenassets.com/embed/index.js"></script>
