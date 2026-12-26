@@ -1,14 +1,26 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import Button from '@/components/Button.astro';
-import { SITE } from '@/site.config';
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import Button from "@/components/Button.astro";
+import { SITE } from "@/site.config";
 
-const tools = ['TypeScript', 'Astro', 'React', 'Figma', 'Tailwind CSS', 'Node.js'];
+const tools = [
+  "TypeScript",
+  "Astro",
+  "React",
+  "Figma",
+  "Tailwind CSS",
+  "Node.js",
+];
 ---
 
-<BaseLayout title="About" description={`A bit about ${SITE.name} and how they work.`}>
+<BaseLayout
+  title="About"
+  description={`A bit about ${SITE.name} and how they work.`}
+>
   <section class="mx-auto max-w-3xl px-6 pt-16 pb-24 sm:pt-24">
-    <p class="text-ink-soft mb-6 font-mono text-xs tracking-[0.2em] uppercase">About</p>
+    <p class="text-ink-soft mb-6 font-mono text-xs tracking-[0.2em] uppercase">
+      About
+    </p>
 
     <h1 class="font-display text-ink max-w-xl text-3xl font-medium sm:text-4xl">
       {SITE.role}.
@@ -16,34 +28,68 @@ const tools = ['TypeScript', 'Astro', 'React', 'Figma', 'Tailwind CSS', 'Node.js
 
     <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
       <p>
-        I start most projects by trying to find the smallest version of the problem — the one
-        screen, one flow, or one fix that actually matters — and build that first, properly, before
-        expanding outward.
+        I start most projects by trying to find the smallest version of the
+        problem — the one screen, one flow, or one fix that actually matters —
+        and build that first, properly, before expanding outward.
       </p>
       <p>
-        That usually means fewer features than a kickoff deck promises, and more attention to the
-        parts people interact with constantly: load times, empty states, error messages, the things
-        that quietly decide whether software feels good to use.
+        That usually means fewer features than a kickoff deck promises, and more
+        attention to the parts people interact with constantly: load times,
+        empty states, error messages, the things that quietly decide whether
+        software feels good to use.
       </p>
       <p>
-        Outside of client and product work, I maintain a couple of small open-source tools and write
-        occasional notes on what I learn building them.
+        Outside of client and product work, I maintain a couple of small
+        open-source tools and write occasional notes on what I learn building
+        them.
       </p>
     </div>
 
     <div class="mt-10">
-      <p class="text-ink-soft mb-3 font-mono text-xs tracking-[0.2em] uppercase">Tools</p>
+      <p class="text-ink-soft mb-3 font-mono text-xs tracking-[0.2em] uppercase">
+        Tools
+      </p>
       <ul class="flex flex-wrap gap-2">
-        {
-          tools.map((tool) => (
-            <li class="border-line text-ink-soft rounded-full border px-3 py-1 font-mono text-xs">
-              {tool}
-            </li>
-          ))
-        }
+        {tools.map((tool) => (
+          <li class="border-line text-ink-soft rounded-full border px-3 py-1 font-mono text-xs">
+            {tool}
+          </li>
+        ))}
       </ul>
     </div>
+    <Button href={`mailto:${SITE.email}`} class="mt-10" variant="accent">
+      Get in touch
+    </Button>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Education</h2>
+      <h3>M.A. Human-Computer Interaction Design</h3>
+      <p>George Washington University</p>
 
-    <Button href={`mailto:${SITE.email}`} class="mt-10">Get in touch</Button>
+      <p>
+        Outside of client and product work, I maintain a couple of small
+        open-source tools and write occasional notes on what I learn building
+        them.
+      </p>
+    </div>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Around the web</h2>
+      <ul>
+        <li>
+          <h3>Podcast</h3>
+        </li>
+      </ul>
+    </div>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Awards</h2>
+      <ul>
+        <li>
+          <h3>Award 1 Name</h3>
+          <small>2020</small>
+          <p>Date</p>
+        </li>
+        <li>Award 2</li>
+        <li>Award 3</li>
+      </ul>
+    </div>
   </section>
 </BaseLayout>

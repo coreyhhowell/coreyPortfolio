@@ -22,5 +22,6 @@ export const SITE = {
 
 export const NAV_LINKS = [
   { label: 'Work', href: '/work' },
+  { label: 'Demo Reel', href: '/testAstroPage' },
   { label: 'About', href: '/about' },
 ] as const;

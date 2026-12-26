@@ -1,8 +1,8 @@
 ---
-title: Waysides.at AR App
+title: Ad fugiat aute sunt consectetur aute magna consequat elit fugiat ullamco amet.
 summary: Cillum do ipsum mollit do veniam do mollit consectetur laboris quis ipsum magna veniam.
 role: UX Design, 
-date: 2026-12-12
+date: 2026-4-8
 tags: [Data Visualization, React, Mapbox]
 repo: https://github.com/your-username/northwind-atlas
 featured: true

@@ -3,12 +3,12 @@ title: Autonome Kunst
 summary: Immersive CRT video art installation
 cover: ../../assets/images/autonomeImages/ak_photo575.webp
 role: Artist
-date: 2025-04-20
+date: 2019-04-20
 tags: [Video Art, Objects, Installation]
 # url: 
 # repo: 
 # pdf: 
-featured: true
+featured: false
 draft: false
 ---
 ![Description of the image](../../assets/images/autonomeImages/ak_photo575.webp)
