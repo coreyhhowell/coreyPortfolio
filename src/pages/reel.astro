@@ -17,7 +17,7 @@ const tools = [
   title="About"
   description={`A bit about ${SITE.name} and how they work.`}
 >
-  <section class="mx-auto max-w-3xl px-6 pt-16 pb-24 sm:pt-24">
+  <section class="mx-auto max-w-5xl px-6 pt-16 pb-24 sm:pt-24">
     <p class="text-ink-soft mb-6 font-mono text-xs tracking-[0.2em] uppercase">
       About
     </p>
@@ -57,9 +57,39 @@ const tools = [
         ))}
       </ul>
     </div>
-
-    <Button href={`mailto:${SITE.email}`} class="mt-10">
+    <Button href={`mailto:${SITE.email}`} class="mt-10" variant="accent">
       Get in touch
     </Button>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Education</h2>
+      <h3>M.A. Human-Computer Interaction Design</h3>
+      <p>George Washington University</p>
+
+      <p>
+        Outside of client and product work, I maintain a couple of small
+        open-source tools and write occasional notes on what I learn building
+        them.
+      </p>
+    </div>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Around the web</h2>
+      <ul>
+        <li>
+          <h3>Podcast</h3>
+        </li>
+      </ul>
+    </div>
+    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+      <h2>Awards</h2>
+      <ul>
+        <li>
+          <h3>Award 1 Name</h3>
+          <small>2020</small>
+          <p>Date</p>
+        </li>
+        <li>Award 2</li>
+        <li>Award 3</li>
+      </ul>
+    </div>
   </section>
 </BaseLayout>

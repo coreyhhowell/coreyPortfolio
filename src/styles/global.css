@@ -105,3 +105,26 @@
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
+/* Keep text at a comfortable reading width */
+.work-content > * {
+  max-width: 65ch;
+}
+
+/* Let media use the full width */
+.work-content > :is(img, figure, video, iframe),
+.work-content > p:has(> img, > video, > iframe) {
+  max-width: 100%;
+}
+
+.work-content :is(img, video, iframe) {
+  width: 100%;
+}
+
+.work-content :is(img, video) {
+  height: auto;
+}
+
+.work-content iframe {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
