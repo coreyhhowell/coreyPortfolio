@@ -5,6 +5,7 @@ import { SITE } from "@/site.config";
 import SectionHeading from "@/components/SectionHeading.astro";
 import { Image } from "astro:assets";
 import headshot from "@/assets/ch_headshot.png";
+import DraggableImages from "@/components/DraggableImages.astro";
 
 const tools = [
   "P5",
@@ -54,6 +55,7 @@ const awards = [
 ];
 ---
 
+<DraggableImages />
 <BaseLayout
   title="About"
   description={`A bit about ${SITE.name} and how they work.`}

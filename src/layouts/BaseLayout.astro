@@ -4,7 +4,6 @@ import Footer from "@/components/Footer.astro";
 import { SITE } from "@/site.config";
 import "@/styles/global.css";
 import BaseHead from "@/components/BaseHead.astro";
-import DraggableImages from "@/components/DraggableImages.astro";
 
 interface Props {
   title: string;
@@ -30,6 +29,5 @@ const {
       <slot />
     </main>
     <Footer />
-    <DraggableImages />
   </body>
 </html>
