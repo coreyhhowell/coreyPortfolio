@@ -52,7 +52,13 @@ const formattedDate = formatDate(date);
         </div>
       )}
     </dl>
-
+    <div class="mt-10 flex flex-wrap gap-3">
+      {pdf && (
+        <Button href={pdf} variant="solid" download>
+          Download Case Study
+        </Button>
+      )}
+    </div>
     <div class="work-content prose prose-sm sm:prose-base mt-10 max-w-none">
       <Content />
     </div>
@@ -65,16 +71,9 @@ const formattedDate = formatDate(date);
       )}
       {repo && (
         <Button href={repo} variant="ghost">
-          View source
+          View repo
         </Button>
       )}
-      <div class="mt-10 flex flex-wrap gap-3">
-        {pdf && (
-          <Button href={pdf} variant="solid" download>
-            Download Case Study
-          </Button>
-        )}
-      </div>
     </div>
   </article>
 </BaseLayout>

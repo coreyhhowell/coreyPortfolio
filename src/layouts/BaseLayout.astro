@@ -1,9 +1,10 @@
 ---
-import Header from '@/components/Header.astro';
-import Footer from '@/components/Footer.astro';
-import { SITE } from '@/site.config';
-import '@/styles/global.css';
-import BaseHead from '@/components/BaseHead.astro';
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import { SITE } from "@/site.config";
+import "@/styles/global.css";
+import BaseHead from "@/components/BaseHead.astro";
+import DraggableImages from "@/components/DraggableImages.astro";
 
 interface Props {
   title: string;
@@ -11,7 +12,11 @@ interface Props {
   image?: string;
 }
 
-const { title, description = SITE.description, image = '/og-image.png' } = Astro.props;
+const {
+  title,
+  description = SITE.description,
+  image = "/og-image.png",
+} = Astro.props;
 ---
 
 <!doctype html>
@@ -25,5 +30,6 @@ const { title, description = SITE.description, image = '/og-image.png' } = Astro
       <slot />
     </main>
     <Footer />
+    <DraggableImages />
   </body>
 </html>

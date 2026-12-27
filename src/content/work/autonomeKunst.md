@@ -7,7 +7,7 @@ date: 2019-04-20
 tags: [Video Art, Objects, Installation]
 # url: 
 # repo: 
-# pdf: 
+# pdf: public/caseStudies/ZkT Long Form Case Study.pdf
 featured: false
 draft: false
 ---

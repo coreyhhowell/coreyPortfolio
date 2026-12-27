@@ -2,14 +2,55 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Button from "@/components/Button.astro";
 import { SITE } from "@/site.config";
+import SectionHeading from "@/components/SectionHeading.astro";
+import { Image } from "astro:assets";
+import headshot from "@/assets/ch_headshot.png";
 
 const tools = [
-  "TypeScript",
+  "P5",
   "Astro",
-  "React",
+  "Typescript",
   "Figma",
-  "Tailwind CSS",
-  "Node.js",
+  "Tailwind",
+  "Strudel",
+  "Python",
+  "C++",
+  "Adobe",
+  "Davinci",
+  "Rhino",
+  "Blender",
+  "CloudCompare",
+  "GODOT",
+  "Unreal Engine",
+  "Arduino",
+  "Espressif",
+  "ARKit",
+];
+
+const awards = [
+  { name: "President’s Volunteer Service Award", date: "2024" },
+  {
+    name: "3rd Place in Consumer Goods and the NextEra Innovation In Sustainability Award in New Venture Competition at George Washington University for a startup 'Thonk Lab'",
+    date: "2024",
+  },
+  { name: "2nd Place, NASA Space Apps Challenge", date: "2023" },
+  { name: "Communication Arts Graduating Senior Award", date: "2021" },
+  {
+    name: "“Best New Artist” Award: Recognized for Inspiring Leadership, Diligence, and Innovative Creative Writing/Direction",
+    date: "2019",
+  },
+  {
+    name: "Best Broadcast Computer Graphics, College Media Association Conference NY",
+    date: "2019",
+  },
+  {
+    name: "Best News Package, College Media Association Conference NY",
+    date: "2019",
+  },
+  {
+    name: "Innovator Optimus – Recognized for Exceptional Multimedia Innovation and Leadership",
+    date: "2018-2019",
+  },
 ];
 ---
 
@@ -23,26 +64,36 @@ const tools = [
     </p>
 
     <h1 class="font-display text-ink max-w-xl text-3xl font-medium sm:text-4xl">
-      {SITE.role}.
+      Corey Howell
     </h1>
-
-    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
-      <p>
-        I start most projects by trying to find the smallest version of the
-        problem — the one screen, one flow, or one fix that actually matters —
-        and build that first, properly, before expanding outward.
-      </p>
-      <p>
-        That usually means fewer features than a kickoff deck promises, and more
-        attention to the parts people interact with constantly: load times,
-        empty states, error messages, the things that quietly decide whether
-        software feels good to use.
-      </p>
-      <p>
-        Outside of client and product work, I maintain a couple of small
-        open-source tools and write occasional notes on what I learn building
-        them.
-      </p>
+    <div class="mt-8 flex flex-col gap-8 md:flex-row md:items-start">
+      <div class="prose prose-sm sm:prose-base max-w-xl">
+        <p>
+          I am a multidisciplinary designer, maker, multimedia producer, and
+          researcher exploring the intersection between humanity and technology.
+        </p>
+        <p>
+          My research explores how non-human intelligences might meaningfully
+          integrate into daily life, from supporting neurodivergent children to
+          reimagining conventions of labor, identity, and care. I imagine
+          potential futures where robots are emotionally resonant with their
+          human counterparts.
+        </p>
+        <p>
+          <strong>For Hire: </strong>I'm currently doing the freelancing thing.
+          Reach out if you have need of creative technology, human-centered
+          design, multimedia production, and more. I'd love to hear about what
+          you're working on.
+        </p>
+      </div>
+      <Image
+        id="headshot"
+        draggable="false"
+        src={headshot}
+        alt="Headshot of Corey Howell"
+        width={640}
+        class="relative z-10 order-first h-auto w-full max-w-xs cursor-grab touch-none select-none rounded-lg active:cursor-grabbing md:order-0 md:w-72 md:shrink-0"
+      />
     </div>
 
     <div class="mt-10">
@@ -60,36 +111,42 @@ const tools = [
     <Button href={`mailto:${SITE.email}`} class="mt-10" variant="accent">
       Get in touch
     </Button>
-    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+    <div class="prose prose-sm sm:prose-base mt-10 max-w-xl">
       <h2>Education</h2>
       <h3>M.A. Human-Computer Interaction Design</h3>
       <p>George Washington University</p>
-
-      <p>
-        Outside of client and product work, I maintain a couple of small
-        open-source tools and write occasional notes on what I learn building
-        them.
-      </p>
+      <h3>B.A. Innovative Media</h3>
+      <p>Henderson State University</p>
     </div>
-    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
+    <div class="prose prose-sm sm:prose-base mt-16 max-w-xl">
       <h2>Around the web</h2>
-      <ul>
-        <li>
-          <h3>Podcast</h3>
+      <ul class="list-none pl-0!">
+        <li class="pl-0!">
+          <a href="https://newventurecompetition.gwu.edu/2024-new-venture-competition-winners">
+            New Venture Competition 2024: Thonk Lab the startup
+          </a>
+        </li>
+        <li class="pl-0!">
+          <a href="https://podcasts.apple.com/us/podcast/the-colored-door-ep-35-corey-howell/id1545235923?i=1000597959164">
+            The Colored Door Podcast: Episode 35 Corey Howell
+          </a>
         </li>
       </ul>
     </div>
-    <div class="prose prose-sm sm:prose-base mt-8 max-w-xl">
-      <h2>Awards</h2>
-      <ul>
-        <li>
-          <h3>Award 1 Name</h3>
-          <small>2020</small>
-          <p>Date</p>
-        </li>
-        <li>Award 2</li>
-        <li>Award 3</li>
-      </ul>
+    <div class="prose prose-sm sm:prose-base mt-20 mb-2 max-w-xl">
+      <h2 class="mb-0">Awards</h2>
     </div>
+    <section class="prose prose-sm sm:prose-base mt-1 max-w-none">
+      <ul class="list-none pl-0!">
+        {awards.map((award) => (
+          <li class="border-line my-0! flex items-baseline justify-between gap-4 border-b py-5 pl-0!">
+            <span class="max-w-[65ch]">{award.name}</span>
+            <span class="text-ink-soft shrink-0 font-mono text-xs">
+              {award.date}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
   </section>
 </BaseLayout>
