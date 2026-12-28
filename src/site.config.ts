@@ -1,6 +1,6 @@
 // Edit this file to re-label the entire site. Header, Footer, the homepage
 // and SEO defaults all read from here instead of hardcoding copy.
-import logo from './assets/logo.svg'
+import logo from './public/logo.svg'
 
 export const SITE = {
   name: 'Corey Howell',
@@ -23,6 +23,6 @@ export const SITE = {
 
 export const NAV_LINKS = [
   { label: 'Work', href: '/work' },
-  { label: 'Reel', href: '/reel' },
+  { label: 'Video', href: '/video' },
   { label: 'About', href: '/about' },
 ] as const;

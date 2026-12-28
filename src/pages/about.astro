@@ -2,10 +2,8 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Button from "@/components/Button.astro";
 import { SITE } from "@/site.config";
-import SectionHeading from "@/components/SectionHeading.astro";
 import { Image } from "astro:assets";
 import headshot from "@/assets/ch_headshot.png";
-import DraggableImages from "@/components/DraggableImages.astro";
 
 const tools = [
   "P5",
@@ -55,7 +53,6 @@ const awards = [
 ];
 ---
 
-<DraggableImages />
 <BaseLayout
   title="About"
   description={`A bit about ${SITE.name} and how they work.`}
@@ -94,7 +91,7 @@ const awards = [
         src={headshot}
         alt="Headshot of Corey Howell"
         width={640}
-        class="relative z-10 order-first h-auto w-full max-w-xs cursor-grab touch-none select-none rounded-lg active:cursor-grabbing md:order-0 md:w-72 md:shrink-0"
+        class="relative z-10 order-first h-auto w-full max-w-xs select-none rounded-lg md:order-0 md:w-72 md:shrink-0"
       />
     </div>
 
