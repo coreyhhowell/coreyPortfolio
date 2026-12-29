@@ -1,4 +1,14 @@
+# Allow all standard search engines to crawl the portfolio
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap-index.xml
+# Optional: Block common AI training crawlers from scraping your designs
+User-agent: GPTBot
+User-agent: Google-Extended
+User-agent: CCBot
+User-agent: anthropic-ai
+User-agent: Claude-Web
+Disallow: /
+
+# Link your sitemap so search engines find all your case studies
+Sitemap: https://yourdomain.com

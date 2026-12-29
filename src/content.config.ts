@@ -3,8 +3,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 // "work" entries live in src/content/work/*.md
-// Each file's `id` is derived from its filename, e.g. studio-os.md -> "studio-os",
-// which becomes the URL at /work/studio-os.
+// Each file's `id` is derived from its filename
 const work = defineCollection({
   loader: glob({ base: './src/content/work', pattern: '**/*.md' }),
   schema: ({ image }) =>

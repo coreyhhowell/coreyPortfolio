@@ -27,9 +27,6 @@
   --surface: #1a1b20;
 }
 
-/* `inline` keeps these resolving against the live --paper/--ink/etc custom
-   properties above at runtime, instead of Tailwind inlining a static value
-   at build time — required for the .dark class swap to work. */
 @theme inline {
   --color-paper: var(--paper);
   --color-ink: var(--ink);
@@ -38,9 +35,6 @@
   --color-line: var(--line);
   --color-surface: var(--surface);
 
-  /* Astro's Fonts API exposes the loaded families on --ff-* (see
-     astro.config.mjs). These map them to font-display / font-body /
-     font-mono utility classes. */
   --font-display: var(--ff-display);
   --font-body: var(--ff-body);
   --font-mono: var(--ff-mono);

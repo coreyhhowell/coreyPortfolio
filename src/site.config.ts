@@ -1,5 +1,3 @@
-// Edit this file to re-label the entire site. Header, Footer, the homepage
-// and SEO defaults all read from here instead of hardcoding copy.
 import logo from './public/logo.svg'
 
 export const SITE = {
