@@ -19,6 +19,7 @@
     "typescript": "^6.0.3"
   },
   "allowScripts": {
-    "tailwindcss@4.3.5": true
+    "tailwindcss@4.3.5": true,
+    "fsevents@2.3.3": true
   }
 }
