@@ -12,7 +12,7 @@ const sorted = [...allWork].sort(
 );
 const featured = sorted.filter((entry) => entry.data.featured);
 const rest = sorted.filter((entry) => !entry.data.featured);
-const selected = [...featured, ...rest].slice(0, 5);
+const selected = featured.slice(0, 5);
 ---
 
 <BaseLayout title={SITE.name}>

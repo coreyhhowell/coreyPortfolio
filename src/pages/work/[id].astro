@@ -58,6 +58,11 @@ const formattedDate = formatDate(date);
           Download Case Study
         </Button>
       )}
+      {repo && (
+        <Button href={repo} variant="ghost">
+          View repo
+        </Button>
+      )}
     </div>
     <div class="work-content prose prose-sm sm:prose-base mt-10 max-w-none">
       <Content />
@@ -67,11 +72,6 @@ const formattedDate = formatDate(date);
       {url && (
         <Button href={url} variant="solid">
           More →
-        </Button>
-      )}
-      {repo && (
-        <Button href={repo} variant="ghost">
-          View repo
         </Button>
       )}
     </div>
