@@ -1,7 +1,7 @@
 ---
 title: NASA Space Apps Hackathon 
 summary: Transforming complex NASA satellite data into accessible agricultural insights for farmers.
-cover: ../../assets/images/nasaHackathonImages/nasaspaceapps_processphotos1.webp
+cover: ../../assets/images/nasaHackathonImages/nasaspaceapps_processphotos1.png
 role: UX Design, 
 date: 2023-8-30
 tags: [Data Visualization, UI, UX, Tableau]
@@ -16,7 +16,7 @@ Agriculturists consistently face significant barriers when trying to access crit
 
 The raw data from NASA, ESA, and other space agencies is often too complex for non-technical users to interpret and effectively utilize in agricultural decision-making, creating a significant accessibility gap that affects farmers' ability to make data-driven decisions.
 
-![A screenshot of the current NASA Earth Data page](../../assets/images/nasaHackathonImages/earthDataCurrent.webp)
+![A screenshot of the current NASA Earth Data page](../../assets/images/nasaHackathonImages/earthDataCurrent.png)
 
 
 
@@ -29,7 +29,7 @@ Our challenge was to bridge the gap between highly technical satellite data and 
 - Create an intuitive interface that could process complex satellite data
 - Develop a solution within the 48-hour hackathon timeframe while leveraging available subject matter experts
   
-![Image Description](../../assets/images/nasaHackathonImages/nasaspaceapps_processphotos1.webp)
+![Image Description](../../assets/images/nasaHackathonImages/nasaspaceapps_processphotos1.png)
 
 ## Action
 Our team executed a rapid ideation and development process over 48 hours:
@@ -55,13 +55,13 @@ Our team executed a rapid ideation and development process over 48 hours:
 ### Solution Delivered: 
 "Project Soil Tycoon" successfully addressed the accessibility challenge by creating an intuitive application that transformed complex NASA Earth data into farmer-friendly insights. The solution effectively abstracted technical complexity while maintaining data accuracy and relevance.
 
-![A reduced search page after rapid ideation](../../assets/images/nasaHackathonImages/Search%20page.webp)
+![A reduced search page after rapid ideation](../../assets/images/nasaHackathonImages/Search%20page.png)
 
 <iframe title="vimeo-player" src="https://player.vimeo.com/video/875219391?h=05576111da" width="100%" height="400" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen style=" width: 100%; height: 400px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);"></iframe>
 
 ### Key Outcomes
 - Won 2nd place in the Washington, DC NASA Space Apps Hackathon
-- Created a pathway for farmers to access previously inaccessible environmental data.
+- Mapped a pathway for farmers to access previously inaccessible environmental data.
 - Successfully integrated InSAR satellite data with user-friendly dashboard design
 - Received positive feedback from subject matter experts and judges
 

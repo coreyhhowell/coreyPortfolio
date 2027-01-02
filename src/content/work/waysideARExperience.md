@@ -1,7 +1,7 @@
 ---
 title: Wayside.at AR Experience
 summary: Creative technology for artist, Andrew Kastner
-cover: ../../assets/images/waysidesImages/wayside_thumbnail.webp
+cover: ../../assets/images/waysidesImages/wayside_thumbnail.png
 role: UX Design, Jr Developer
 date: 2025-6-30
 tags: [User Experience, React, Mapbox]
@@ -21,14 +21,14 @@ The experience needed to feel ambient and integrated with the natural environmen
 ## Task
 I designed the app's experiential framework while creating 20+ detailed 3D models. I also contributed to the technical pipeline, collaborating on point cloud conversion and Three.js development for seamless geometry morphing.
 
-![Hand-drawn sketches and notes in blue ink showing AR design concepts, accessibility considerations, and 3D modeling tasks" class="project-image](../../assets/images/waysidesImages/waysidesNotebook.webp)
+![Hand-drawn sketches and notes in blue ink showing AR design concepts, accessibility considerations, and 3D modeling tasks" class="project-image](../../assets/images/waysidesImages/waysidesNotebook.png)
 
 
 
 ## Action
 Comprehensive design and development process:
 
-![Series of hand-drawn mobile app wireframes showing different screen layouts and navigation patterns for the AR experience" class="project-image](../../assets/images/waysidesImages/waysidesWireframes.webp)
+![Series of hand-drawn mobile app wireframes showing different screen layouts and navigation patterns for the AR experience" class="project-image](../../assets/images/waysidesImages/waysidesWireframes.png)
 
 ### Design Approach
 - Observed park behaviors and conducted collaborative sessions to refine the user journey. 
@@ -47,7 +47,7 @@ Comprehensive design and development process:
 ## Result
 User testing showed visitors successfully following the ideogram-based map and engaging with each experience. The solution delivered high user retention and cross-platform AR compatibility.
 
-![Two smartphones displaying AR application interface with map overlay, pop-up window showing environmental context and location-based guidance" class="project-image](../../assets/images/waysidesImages/waysidesAppHighlight.webp)
+![Two smartphones displaying AR application interface with map overlay, pop-up window showing environmental context and location-based guidance" class="project-image](../../assets/images/waysidesImages/waysidesAppHighlight.png)
 
 ### Key Outcomes
 - **User Engagement:** Visitors actually stayed with the app to the end of the experience! Google Analytics and Hotjar were used to measure and record feedback.
