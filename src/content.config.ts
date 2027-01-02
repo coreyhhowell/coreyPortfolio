@@ -23,3 +23,16 @@ const work = defineCollection({
 });
 
 export const collections = { work };
+
+/* 
+USED TAGS
+Graphic Design
+Cinematography
+Editing
+UX
+UI
+Music Video
+Video
+
+
+*/
